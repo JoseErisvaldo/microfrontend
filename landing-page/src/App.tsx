@@ -1,11 +1,12 @@
 import "./App.css";
+import { Link } from "react-router";
 
 function App() {
   return (
     <>
       Seja bem vindo a minha landing page <br />
-      <a href="/support">Suporte</a>
-      <a href="/about">Sobre</a>
+      <Link to="support">Suporte</Link>
+      <Link to="about">Sobre</Link>
     </>
   );
 }

@@ -13,7 +13,7 @@ export default defineConfig({
       exposes: {
         "./main": "./src/RemoteApp.tsx",
       },
-      shared: ["react", "react-dom"],
+      shared: ["react", "react-dom", "react-router"],
     }),
   ],
   build: {
