@@ -1,4 +1,5 @@
-import Auth from "../features/onboard/auth/auth.view";
+import Auth from "../features/auth/auth.view";
+import NotFound from "../features/not-found";
 import OnboardView from "../features/onboard/onboard.view";
 import LandingPageView from "../landing-page/landing-page.view";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router";
@@ -11,7 +12,7 @@ export default function RoutesApp() {
         <Route path="/landing-page/*" element={<LandingPageView />} />
         <Route path="/onboard/*" element={<OnboardView />} />
         <Route path="/auth/" element={<Auth />} />
-        <Route path="*" element={<div>Not Found</div>} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
   );
