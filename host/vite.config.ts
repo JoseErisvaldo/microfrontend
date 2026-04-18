@@ -11,6 +11,7 @@ export default defineConfig({
       filename: "remoteEntry.js",
       remotes: {
         landingPage: "http://localhost:4173/assets/remoteEntry.js",
+        onboard: "http://localhost:4174/assets/remoteEntry.js",
       },
       shared: ["react", "react-dom", "react-router"],
     }),
