@@ -1,7 +1,7 @@
 import Auth from "../features/auth/auth.view";
+import LandingPageView from "../features/landing-page/landing-page.view";
 import NotFound from "../features/not-found";
 import OnboardView from "../features/onboard/onboard.view";
-import LandingPageView from "../landing-page/landing-page.view";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router";
 
 export default function RoutesApp() {

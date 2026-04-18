@@ -1,6 +1,6 @@
 import { lazy, Suspense } from "react";
 import { Link } from "react-router";
-import { navItems } from "../features/shared/constants/navigation";
+import { navItems } from "../shared/constants/navigation";
 
 const LandingPage = lazy(() => import("landingPage/main"));
 
