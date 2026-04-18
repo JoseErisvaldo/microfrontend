@@ -1,0 +1,13 @@
+import LandingPageView from "../landing-page/landing-page.view";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router";
+
+export default function RoutesApp() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Navigate to="/landing-page" replace />} />
+        <Route path="/landing-page/*" element={<LandingPageView />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}

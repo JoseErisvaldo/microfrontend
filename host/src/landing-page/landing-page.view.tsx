@@ -1,9 +1,8 @@
-import "./App.css";
 import { lazy, Suspense } from "react";
 
 const LandingPage = lazy(() => import("landingPage/main"));
 
-function App() {
+function LandingPageView() {
   return (
     <>
       <div>JS Soluções</div>
@@ -14,4 +13,4 @@ function App() {
   );
 }
 
-export default App;
+export default LandingPageView;

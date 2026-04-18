@@ -12,7 +12,7 @@ export default defineConfig({
       remotes: {
         landingPage: "http://localhost:4173/assets/remoteEntry.js",
       },
-      shared: ["react", "react-dom"],
+      shared: ["react", "react-dom", "react-router"],
     }),
   ],
   build: {
